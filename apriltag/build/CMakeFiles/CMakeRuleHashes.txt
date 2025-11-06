@@ -1,0 +1,4 @@
+# Hashes of file build rules.
+f5d02d742d3df08b409f36e72e0d60da CMakeFiles/apriltag_py_docstrings
+179490367d4e62a407f629d22f8951c0 apriltag_detect_docstring.h
+0982b59a4873b88285f2b0647a77888d apriltag_py_type_docstring.h

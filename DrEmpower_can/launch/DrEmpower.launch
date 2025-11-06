@@ -1,0 +1,60 @@
+<launch>
+    <!-- 传递设备路径参数 -->
+    <param name="device_paths" value="$(arg device_paths)" />
+    
+    <!-- <node pkg="DrEmpower_can" type="set_id.py" name="set_id" output="screen"/>
+
+    <node pkg="DrEmpower_can" type="set_angle.py" name="set_angle" output="screen"/>
+    <node pkg="DrEmpower_can" type="set_angles.py" name="set_angles" output="screen"/>
+    <node pkg="DrEmpower_can" type="step_angle.py" name="step_angle" output="screen"/>
+    <node pkg="DrEmpower_can" type="step_angles.py" name="step_angles" output="screen"/>
+    <node pkg="DrEmpower_can" type="set_angle_adaptive.py" name="set_angle_adaptive" output="screen"/>
+    <node pkg="DrEmpower_can" type="set_angles_adaptive.py" name="set_angles_adaptive" output="screen"/>
+    <node pkg="DrEmpower_can" type="impedance_control.py" name="impedance_control" output="screen"/>
+    <node pkg="DrEmpower_can" type="impedance_control_multi.py" name="impedance_control_multi" output="screen"/>
+    <node pkg="DrEmpower_can" type="motion_follow_aid.py" name="motion_follow_aid" output="screen"/>
+    <node pkg="DrEmpower_can" type="motion_follow_aid_multi.py" name="motion_follow_aid_multi" output="screen"/>
+    <node pkg="DrEmpower_can" type="position_done.py" name="position_done" output="screen"/>
+    <node pkg="DrEmpower_can" type="positions_done.py" name="positions_done" output="screen"/>
+    <node pkg="DrEmpower_can" type="set_speed.py" name="set_speed" output="screen"/>
+    <node pkg="DrEmpower_can" type="set_speeds.py" name="set_speeds" output="screen"/>
+    <node pkg="DrEmpower_can" type="set_torque.py" name="set_torque" output="screen"/>
+    <node pkg="DrEmpower_can" type="set_torques.py" name="set_torques" output="screen"/>
+    <node pkg="DrEmpower_can" type="estop.py" name="estop" output="screen"/>
+
+    <node pkg="DrEmpower_can" type="get_id.py" name="get_id" output="screen"/>
+    <node pkg="DrEmpower_can" type="get_ids.py" name="get_ids" output="screen"/>
+    <node pkg="DrEmpower_can" type="get_angle.py" name="get_angle" output="screen"/>
+    <node pkg="DrEmpower_can" type="get_speed.py" name="get_speed" output="screen"/>
+    <node pkg="DrEmpower_can" type="get_state.py" name="get_state" output="screen"/>
+    <node pkg="DrEmpower_can" type="get_torque.py" name="get_torque" output="screen"/>
+    <node pkg="DrEmpower_can" type="get_vol_cur.py" name="get_vol_cur" output="screen"/>
+    <node pkg="DrEmpower_can" type="enable_angle_speed_torque_state.py" name="enable_angle_speed_torque_state" output="screen"/>
+    <node pkg="DrEmpower_can" type="set_state_feedback_rate_ms.py" name="set_state_feedback_rate_ms" output="screen"/>
+    <node pkg="DrEmpower_can" type="angle_speed_torque_state.py" name="angle_speed_torque_state" output="screen"/>
+    <node pkg="DrEmpower_can" type="angle_speed_torque_states.py" name="angle_speed_torque_states" output="screen"/>
+    <node pkg="DrEmpower_can" type="disable_angle_speed_torque_state.py" name="disable_angle_speed_torque_state" output="screen"/>
+    <node pkg="DrEmpower_can" type="get_angle_speed_torque_all.py" name="get_angle_speed_torque_all" output="screen"/>
+    <node pkg="DrEmpower_can" type="get_pid.py" name="get_pid" output="screen"/>
+    <node pkg="DrEmpower_can" type="read_property.py" name="read_property" output="screen"/>
+
+    <node pkg="DrEmpower_can" type="set_zero_position.py" name="set_zero_position" output="screen"/>
+    <node pkg="DrEmpower_can" type="set_zero_position_temp.py" name="set_zero_position_temp" output="screen"/>
+    <node pkg="DrEmpower_can" type="set_angle_range.py" name="set_angle_range" output="screen"/>
+    <node pkg="DrEmpower_can" type="disable_angle_range.py" name="disable_angle_range" output="screen"/>
+    <node pkg="DrEmpower_can" type="set_angle_range_config.py" name="set_angle_range_config" output="screen"/>
+    <node pkg="DrEmpower_can" type="disable_angle_range_config.py" name="disable_angle_range_config" output="screen"/>
+    <node pkg="DrEmpower_can" type="set_speed_limit.py" name="set_speed_limit" output="screen"/>
+    <node pkg="DrEmpower_can" type="set_torque_limit.py" name="set_torque_limit" output="screen"/>
+    <node pkg="DrEmpower_can" type="set_speed_adaptive.py" name="set_speed_adaptive" output="screen"/>
+    <node pkg="DrEmpower_can" type="set_torque_adaptive.py" name="set_torque_adaptive" output="screen"/>
+    <node pkg="DrEmpower_can" type="set_pid.py" name="set_pid" output="screen"/>
+    <node pkg="DrEmpower_can" type="set_mode.py" name="set_mode" output="screen"/>
+    <node pkg="DrEmpower_can" type="set_can_baud_rate.py" name="set_can_baud_rate" output="screen"/>
+    <node pkg="DrEmpower_can" type="write_property.py" name="write_property" output="screen"/>
+    <node pkg="DrEmpower_can" type="save_config.py" name="save_config" output="screen"/> -->
+    
+    <node pkg="DrEmpower_can" type="reboot.py" name="reboot" output="screen"/>
+    <node pkg="DrEmpower_can" type="init_config.py" name="init_config" output="screen"/>
+</launch>
+

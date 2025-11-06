@@ -1,0 +1,2 @@
+uint8 id_num
+uint16 torque_adaptive

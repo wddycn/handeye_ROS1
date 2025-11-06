@@ -1,0 +1,3 @@
+uint8 id_num
+uint8 joint_num
+uint16 speed_adaptive

@@ -1,0 +1,62 @@
+<launch>
+    <!-- 传递设备路径参数 -->
+    <param name="device_paths" value="$(arg device_paths)" />
+
+    <node pkg="DrRobotController_six_axes_can" type="write_param.py" name="write_param" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="save_robot_config.py" name="save_robot_config" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="robot_instantiation.py" name="robot_instantiation" output="screen"/>
+
+    <node pkg="DrRobotController_six_axes_can" type="set_arm_pose.py" name="set_arm_pose" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="set_arm_position.py" name="set_arm_position" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="set_arm_P_Y_R.py" name="set_arm_P_Y_R" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="set_arm_relative_pose.py" name="set_arm_relative_pose" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="set_arm_relative_position.py" name="set_arm_relative_position" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="set_arm_relative_P_Y_R.py" name="set_arm_relative_P_Y_R" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="robot_estop.py" name="robot_estop" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="pose_done.py" name="pose_done" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="set_arm_poses_curve_pre.py" name="set_arm_poses_curve_pre" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="set_arm_poses_curve_do.py" name="set_arm_poses_curve_do" output="screen"/>
+
+    <node pkg="DrRobotController_six_axes_can" type="add_pose.py" name="add_pose" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="do_pose.py" name="do_pose" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="tutorial_program.py" name="tutorial_program" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="tutorial_do.py" name="tutorial_do" output="screen"/>
+
+    <node pkg="DrRobotController_six_axes_can" type="impedance_control_joints.py" name="impedance_control_joints" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="gravity_compensation.py" name="gravity_compensation" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="out_of_gravity_compensation.py" name="out_of_gravity_compensation" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="zero_force_pull.py" name="zero_force_pull" output="screen"/>
+
+    <node pkg="DrRobotController_six_axes_can" type="show_pose_x_y_z.py" name="show_pose_x_y_z" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="show_pose_P_Y_R.py" name="show_pose_P_Y_R" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="show_joint_z_position.py" name="show_joint_z_position" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="show_joint_x_position.py" name="show_joint_x_position" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="detect_joints.py" name="detect_joints" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="detect_pose_x_y_z.py" name="detect_pose_x_y_z" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="detect_pose_P_Y_R.py" name="detect_pose_P_Y_R" output="screen"/>
+
+    <node pkg="DrRobotController_six_axes_can" type="read_param.py" name="read_param" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="read_param_pose_done.py" name="read_param_pose_done" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="read_joint_motor_property.py" name="read_joint_motor_property" output="screen"/>
+
+    <node pkg="DrRobotController_six_axes_can" type="write_joint_motor_property.py" name="write_joint_motor_property" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="motor_control_save_config.py" name="motor_control_save_config" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="motor_control_set_zero_position.py" name="motor_control_set_zero_position" output="screen"/>
+
+    <node pkg="DrRobotController_six_axes_can" type="free.py" name="free" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="lock.py" name="lock" output="screen"/>
+
+    <node pkg="DrRobotController_six_axes_can" type="motor_control_set_angle.py" name="motor_control_set_angle" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="motor_control_step_angle.py" name="motor_control_step_angle" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="motor_control_set_angle_adaptive.py" name="motor_control_set_angle_adaptive" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="motor_control_impedance_control.py" name="motor_control_impedance_control" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="motor_control_motion_aid.py" name="motor_control_motion_aid" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="motor_control_position_done.py" name="motor_control_position_done" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="motor_control_set_speed.py" name="motor_control_set_speed" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="motor_control_set_torque.py" name="motor_control_set_torque" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="motor_control_set_speed_adaptive.py" name="motor_control_set_speed_adaptive" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="motor_control_set_torque_adaptive.py" name="motor_control_set_torque_adaptive" output="screen"/>
+    <node pkg="DrRobotController_six_axes_can" type="motor_control_estop.py" name="motor_control_estop" output="screen"/>
+
+</launch>
+

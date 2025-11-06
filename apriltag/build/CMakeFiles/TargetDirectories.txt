@@ -1,0 +1,11 @@
+/home/ycn/robot_arm_ws/src/apriltag/build/CMakeFiles/install/strip.dir
+/home/ycn/robot_arm_ws/src/apriltag/build/CMakeFiles/install/local.dir
+/home/ycn/robot_arm_ws/src/apriltag/build/CMakeFiles/install.dir
+/home/ycn/robot_arm_ws/src/apriltag/build/CMakeFiles/list_install_components.dir
+/home/ycn/robot_arm_ws/src/apriltag/build/CMakeFiles/rebuild_cache.dir
+/home/ycn/robot_arm_ws/src/apriltag/build/CMakeFiles/edit_cache.dir
+/home/ycn/robot_arm_ws/src/apriltag/build/CMakeFiles/opencv_demo.dir
+/home/ycn/robot_arm_ws/src/apriltag/build/CMakeFiles/apriltag_demo.dir
+/home/ycn/robot_arm_ws/src/apriltag/build/CMakeFiles/apriltag..dir
+/home/ycn/robot_arm_ws/src/apriltag/build/CMakeFiles/apriltag_py_docstrings.dir
+/home/ycn/robot_arm_ws/src/apriltag/build/CMakeFiles/apriltag.dir
